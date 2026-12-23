@@ -1,0 +1,21 @@
+# CityPulse backend dependencies
+# Pin to the versions currently installed and verified in the project venv.
+# Install with:  pip install -r requirements.txt
+
+# Web framework + ASGI server
+fastapi==0.166.0
+uvicorn==0.56.0
+
+# Data validation (imported directly in main.py)
+pydantic==2.14.4
+
+# PostgreSQL driver (psycopg 3, with binary extras for the C speedups)
+psycopg[binary]==3.3.10
+
+# Authentication / security
+PyJWT==2.15.1
+pwdlib[argon2]==0.4.2
+
+# Environment + multipart form/file uploads
+python-dotenv==1.2.4
+python-multipart==0.0.34
